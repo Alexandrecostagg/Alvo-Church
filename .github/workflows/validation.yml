@@ -2,7 +2,7 @@ name: Validate platform
 on:
   pull_request:
   push:
-    branches: [main, "codex/**"]
+    branches: [main]
 permissions:
   contents: read
 concurrency:
@@ -24,6 +24,7 @@ jobs:
       - run: corepack pnpm install --frozen-lockfile
       - run: corepack pnpm --filter @alvo/web exec next typegen
       - run: corepack pnpm test
+      - run: node --test scripts/tar-toolchain.test.cjs
       - run: corepack pnpm audit --audit-level=high
       - run: corepack pnpm typecheck
   builds:
