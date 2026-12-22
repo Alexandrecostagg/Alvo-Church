@@ -25,6 +25,7 @@ jobs:
       - run: corepack pnpm --filter @alvo/web exec next typegen
       - run: corepack pnpm test
       - run: node --test scripts/tar-toolchain.test.cjs
+      - run: node --test scripts/plist-toolchain.test.cjs
       - run: corepack pnpm audit --audit-level=high
       - run: corepack pnpm typecheck
   builds:
