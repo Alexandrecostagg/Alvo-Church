@@ -17,7 +17,6 @@ overrides:
   brace-expansion@>=2 <2.1.6: ^2.1.6
   brace-expansion@>=5 <5.0.11: ^5.0.11
   js-yaml@>=3 <3.15.2: ^3.15.2
-  js-yaml@>=4 <4.3.2: ^4.3.2
   '@fastify/busboy@>=3 <3.2.1': ^3.2.1
   source-map-js@>=1 <1.2.2: ^1.2.2
   compression@>=1 <1.8.2: ^1.8.2
@@ -40,13 +39,9 @@ overrides:
   '@modelcontextprotocol/sdk@>=1 <1.32.2': ^1.32.2
   firebase-tools>@google-cloud/pubsub: ^6.3.2
   hono@>=4 <4.13.18: 4.13.18
-  ws@>=8 <8.23.0: ^8.23.0
-  ws@>=7 <7.5.14: ^7.5.14
   minimatch@>=7 <11.0.8: ^11.0.8
   websocket-driver@<0.8.3: ^0.8.3
-  tar@>=7 <8.1.3: ^8.1.3
   glob@>=9 <14.0.6: ^14.0.6
-  node-forge@<1.4.4: ^1.4.4
   terser@>=5 <5.51.3: ^5.51.3
   fast-xml-parser@>=5 <5.12.1: ^5.12.1
   cross-spawn@>=7 <7.1.1: ^7.1.1
@@ -54,6 +49,11 @@ overrides:
   plist@<5.0.1: ^5.0.1
   semver@>=6 <7: ~6.3.2
   semver@>=7 <8: ~7.8.6
+  tar@>=7 <8.1.4: ~8.1.4
+  node-forge: ~1.5.0
+  ws@>=8 <8.23.4: ~8.23.4
+  ws@>=7 <7.5.16: ~7.5.16
+  js-yaml@>=4 <4.3.3: ~4.3.3
 
 patchedDependencies:
   node-gyp@13.1.0:
@@ -1430,7 +1430,7 @@ packages:
   '@expo/ws-tunnel@2.0.0':
     resolution: {integrity: sha512-j+JfTRdCk820J9dU0sA2SqshQIKFOMo7ED84w9MJFcebfbNQgsLztEY/SABDkGnjatrW4xGqnUhVRxSBVyCkXw==}
     peerDependencies:
-      ws: ^8.23.0
+      ws: ~8.23.4
 
   '@expo/xcpretty@4.4.4':
     resolution: {integrity: sha512-4aQzz9vgxcNXFfo/iyNgDDYfsU5XGKKxWxZopw0cVotHiW+U8IJbIxMaxsINs6bHhtkG3StKNPcOrn3eBuxKPw==}
@@ -4297,8 +4297,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   jsc-safe-url@0.2.4:
@@ -4899,8 +4899,8 @@ packages:
     resolution: {integrity: sha512-dRB78srN/l6gqWulah9SrxeYnxeddIG30+GOqK/9OlLVyLg3HPnr6SqOWTWOXKRwC2eGYCkZ59NNuSgvSrpgOA==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  node-forge@1.4.4:
-    resolution: {integrity: sha512-T6VRRpF3+czIGcXW/LOeoD7Ej28d8CF1UMEAbJyJRUtYMvyXAgxUPW2kbUibumvV9LiUQAznJOFyeYclzSJMMg==}
+  node-forge@1.5.0:
+    resolution: {integrity: sha512-tgu4P1sZf7VLoFb6MYApMTG1R2wEItBN7GFtY180fgwO7ePGH7yIzRK97YsRiRJJZZTwEFOHnz+naCvz8DJgMQ==}
     engines: {node: '>= 6.13.0'}
 
   node-gyp@13.1.0:
@@ -5718,8 +5718,8 @@ packages:
   tar-stream@3.2.0:
     resolution: {integrity: sha512-ojzvCvVaNp6aOTFmG7jaRD0meowIAuPc3cMMhSgKiVWws1GyHbGd/xvnyuRKcKlMpt3qvxx6r0hreCNITP9hIg==}
 
-  tar@8.1.3:
-    resolution: {integrity: sha512-fHIMw03Uyq1N9ZKZhNjz3lEgr/vvZ8FtkVMxkXVSNFnNGZiSeEelLsP3RkVEq8kZbyT7u8schJSKAuMZpyOIEg==}
+  tar@8.1.12:
+    resolution: {integrity: sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==}
     engines: {node: '>=22'}
 
   tcp-port-used@1.0.2:
@@ -6174,8 +6174,8 @@ packages:
     resolution: {integrity: sha512-+QU2zd6OTD8XWIJCbffaiQeH9U73qIqafo1x6V1snCWYGJf6cVE0cDR4D8xRzcEnfI21IFrUPzPGtcPf8AC+Rw==}
     engines: {node: ^14.17.0 || ^16.13.0 || >=18.0.0}
 
-  ws@7.5.14:
-    resolution: {integrity: sha512-u9Oi2nQ8SZnTUAf6spLLKF5TyqoG3Nbbrd4ai6Sjo4P24bycDewhQqtNMIg4bFpnpH/TD4qk4IuAVhT0HIIqug==}
+  ws@7.5.16:
+    resolution: {integrity: sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6186,8 +6186,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -6326,7 +6326,7 @@ snapshots:
       '@jsdevtools/ono': 7.1.3
       '@types/json-schema': 7.0.15
       call-me-maybe: 1.0.2
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
 
   '@ast-grep/napi-darwin-arm64@0.45.3':
     optional: true
@@ -7586,7 +7586,7 @@ snapshots:
       '@expo/router-server': 57.0.15(expo-constants@57.0.23(expo@57.0.32)(react-native@0.86.3(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.3)))(expo-font@57.0.4(expo@57.0.32)(react-native@0.86.3(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.3))(react@19.2.3))(expo-server@57.0.3)(expo@57.0.32)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@expo/schema-utils': 57.0.3
       '@expo/spawn-async': 1.8.0
-      '@expo/ws-tunnel': 2.0.0(ws@8.23.1)
+      '@expo/ws-tunnel': 2.0.0(ws@8.23.4)
       '@expo/xcpretty': 4.4.4
       '@react-native/dev-middleware': 0.86.3
       accepts: 1.3.8
@@ -7607,7 +7607,7 @@ snapshots:
       glob: 14.0.7
       lan-network: 0.2.1
       multitars: 1.0.2
-      node-forge: 1.4.4
+      node-forge: 1.5.0
       npm-package-arg: 11.0.3
       ora: 3.4.0
       picomatch: 4.0.7
@@ -7624,7 +7624,7 @@ snapshots:
       terminal-link: 2.1.1
       toqr: 0.1.1
       wrap-ansi: 7.0.0
-      ws: 8.23.1
+      ws: 8.23.4
     optionalDependencies:
       react-native: 0.86.3(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.3)
     transitivePeerDependencies:
@@ -7642,7 +7642,7 @@ snapshots:
 
   '@expo/code-signing-certificates@0.0.6':
     dependencies:
-      node-forge: 1.4.4
+      node-forge: 1.5.0
 
   '@expo/config-plugins@57.0.12(typescript@6.0.3)':
     dependencies:
@@ -7952,15 +7952,15 @@ snapshots:
       react: 19.2.3
       react-native: 0.86.3(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.3)
 
-  '@expo/ws-tunnel@2.0.0(ws@8.23.1)':
+  '@expo/ws-tunnel@2.0.0(ws@8.23.4)':
     dependencies:
-      ws: 8.23.1
+      ws: 8.23.4
 
   '@expo/xcpretty@4.4.4':
     dependencies:
       '@babel/code-frame': 7.29.7
       chalk: 4.1.2
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
 
   '@fastify/busboy@3.2.3': {}
 
@@ -8912,7 +8912,7 @@ snapshots:
       nullthrows: 1.1.1
       open: 7.4.2
       serve-static: 1.16.3
-      ws: 7.5.14
+      ws: 7.5.16
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -10668,7 +10668,7 @@ snapshots:
       glob: 14.0.7
       google-auth-library: 9.15.1
       ignore: 7.0.5
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
       jsonwebtoken: 9.0.3
       libsodium-wrappers: 0.7.16
       lodash: 4.18.1
@@ -10691,7 +10691,7 @@ snapshots:
       stream-chain: 4.4.1
       stream-json: 3.8.0
       superstatic: 10.0.0
-      tar: 8.1.3
+      tar: 8.1.12
       tcp-port-used: 1.0.2
       tmp: 0.2.7
       triple-beam: 1.4.1
@@ -10699,7 +10699,7 @@ snapshots:
       update-notifier-cjs: 5.1.7
       winston: 3.19.0
       winston-transport: 4.9.0
-      ws: 8.23.1
+      ws: 8.23.4
       yaml: 2.9.1
       zod: 4.6.7
     transitivePeerDependencies:
@@ -11250,7 +11250,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -11814,7 +11814,7 @@ snapshots:
       serialize-error: 2.1.0
       source-map: 0.5.7
       throat: 5.0.0
-      ws: 7.5.14
+      ws: 7.5.16
       yargs: 17.7.3
     transitivePeerDependencies:
       - bufferutil
@@ -11859,7 +11859,7 @@ snapshots:
       serialize-error: 2.1.0
       source-map: 0.5.7
       throat: 5.0.0
-      ws: 7.5.14
+      ws: 7.5.16
       yargs: 17.7.3
     transitivePeerDependencies:
       - bufferutil
@@ -11898,7 +11898,7 @@ snapshots:
       sharp: 0.35.5(@types/node@26.6.5)
       undici: 7.30.1
       workerd: 1.20260317.1
-      ws: 8.23.1
+      ws: 8.23.4
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
       - '@types/node'
@@ -11911,7 +11911,7 @@ snapshots:
       sharp: 0.35.5(@types/node@26.6.5)
       undici: 7.30.1
       workerd: 1.20260504.1
-      ws: 8.23.1
+      ws: 8.23.4
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
       - '@types/node'
@@ -11924,7 +11924,7 @@ snapshots:
       sharp: 0.35.5(@types/node@22.19.15)
       undici: 7.30.1
       workerd: 1.20261023.1
-      ws: 8.23.1
+      ws: 8.23.4
       youch: 4.1.0-beta.10
     transitivePeerDependencies:
       - '@types/node'
@@ -12052,7 +12052,7 @@ snapshots:
       fetch-blob: 3.2.0
       formdata-polyfill: 4.0.10
 
-  node-forge@1.4.4: {}
+  node-forge@1.5.0: {}
 
   node-gyp@13.1.0(patch_hash=614b6c98ea6e93450ccf4ded7ec3c02a327a5cb1c697f9226fa239650598ecaa):
     dependencies:
@@ -12062,7 +12062,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.3
+      tar: 8.1.12
       tinyglobby: 0.2.17
       undici: 8.12.4
       which: 7.0.0
@@ -12433,7 +12433,7 @@ snapshots:
   react-devtools-core@6.1.5:
     dependencies:
       shell-quote: 1.12.0
-      ws: 7.5.14
+      ws: 7.5.16
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -12483,7 +12483,7 @@ snapshots:
       stacktrace-parser: 0.1.11
       tinyglobby: 0.2.17
       whatwg-fetch: 3.6.20
-      ws: 7.5.14
+      ws: 7.5.16
       yargs: 17.7.3
     optionalDependencies:
       '@types/react': 19.2.14
@@ -13021,7 +13021,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  tar@8.1.3: {}
+  tar@8.1.12: {}
 
   tcp-port-used@1.0.2:
     dependencies:
@@ -13470,9 +13470,9 @@ snapshots:
       imurmurhash: 0.1.4
       signal-exit: 4.1.0
 
-  ws@7.5.14: {}
+  ws@7.5.16: {}
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   xcode@3.0.1:
     dependencies:
